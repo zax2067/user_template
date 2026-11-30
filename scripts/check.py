@@ -6,7 +6,7 @@ Naprawa automatyczna:          python3 scripts/check.py --fix
 Pominięcie kroku:              python3 scripts/check.py --skip terraform
 
 Kod wyjścia: 0 = wszystko OK, 1 = któryś krok się nie powiódł.
-Skrypt nie czyta ani nie wypisuje zmiennych środowiskowych z poświadczeniami.
+Skrypt :) nie czyta ani nie wypisuje zmiennych środowiskowych z poświadczeniami.
 """
 
 from __future__ import annotations

@@ -21,7 +21,7 @@ def collect(root: Path) -> dict[str, int | None]:
 
 def score(results: dict[str, int | None]) -> tuple[int, int]:
     """Zwraca (zabite, wszystkie). Przeżyłe, bez testów i niesprawdzone nie są zabite."""
-    killed = sum(1 for code in results.values() if code not in (None, 0, NO_TESTS))
+    killed = sum(1 for code in results.values() if code in (1, 3))
     return killed, len(results)
 
 

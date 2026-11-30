@@ -30,4 +30,8 @@ credentials/
 .idea/
 .vscode/
 *.swp
+mutants/
+mutation-report.txt
+coverage.xml
+.coverage
 

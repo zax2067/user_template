@@ -15,11 +15,13 @@ Jeśli brakuje któregoś z nich, zapytaj użytkownika.
    - znana wersja: `https://registry.terraform.io/providers/hashicorp/azurerm/<wersja>/docs/resources/<zasób_bez_prefiksu>`
    - nieznana wersja: `https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/<zasób_bez_prefiksu>`
 3. **Przeglądarka.** Otwórz adres przez Playwright MCP (`browser_navigate`), potem odczytaj stronę
-   (`browser_snapshot` lub `browser_find`). Poszukaj argumentu w sekcjach Argument Reference i Attributes Reference.
+   (`browser_snapshot` lub `browser_find`). Poszukaj argumentu w sekcji Argument Reference.
+   Sama obecność w Attributes Reference nie potwierdza obsługi argumentu konfiguracyjnego.
    Odnotuj wersję widoczną na stronie, jeśli jest.
 4. **Wynik.** Zwróć dokładnie jeden z trzech:
-   - `ZNALEZIONO`: argument jest opisany na stronie.
-   - `NIE ZNALEZIONO W SPRAWDZONEJ WERSJI`: strona się załadowała, ale argumentu na niej nie ma.
+   - `ZNALEZIONO`: argument jest opisany w sekcji Argument Reference.
+   - `NIE ZNALEZIONO W SPRAWDZONEJ WERSJI`: strona się załadowała, ale argumentu nie ma w sekcji Argument Reference.
+     Jeśli nazwa występuje wyłącznie w Attributes Reference, wyjaśnij, że opisano eksportowany atrybut, nie argument konfiguracji.
    - `NIE ZWERYFIKOWANO`: strony nie udało się otworzyć lub odczytać (błąd, 404, brak Playwright MCP).
    Nie zgaduj na podstawie pamięci.
 5. **Format odpowiedzi** (zwięźle, po polsku):
